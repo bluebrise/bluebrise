@@ -3,7 +3,7 @@
 - My name is Benjamin.  
 - 🔭 I’m currently teaching OSS application and development.
 - 🌱 I’m currently learning WebTransport
-- 📫 How to reach me: coolbrise@cu.ac.kr
+- 📫 How to reach me: coolbrise@gmail.com
 
 <!--
 **bluebrise/bluebrise** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
