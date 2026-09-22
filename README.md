@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 - My name is Benjamin.  
-- 🔭 I’m currently teaching OSS application and development.
+- 🔭 I’m currently teaching OSS application and development, Python, and Operating System.
 - 🌱 I’m currently learning WebTransport
 - 📫 How to reach me: coolbrise@gmail.com
 
